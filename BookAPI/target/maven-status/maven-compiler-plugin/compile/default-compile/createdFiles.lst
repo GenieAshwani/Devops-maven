@@ -1,0 +1,3 @@
+com\cfs\BookAPI\entity\Book.class
+com\cfs\BookAPI\BookApiApplication.class
+com\cfs\BookAPI\controller\BookController.class
